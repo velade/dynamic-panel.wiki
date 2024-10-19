@@ -1,1 +1,2 @@
-Welcome to the dynamic-panel wiki!
+[簡介](https://github.com/velade/dynamic-panel/wiki/%E5%8B%95%E6%85%8B%E9%9D%A2%E6%9D%BF%EF%BC%88Gnome%E9%9D%A2%E6%9D%BF%E5%A4%A7%E4%BF%AE%EF%BC%89)
+[設定說明](https://github.com/velade/dynamic-panel/wiki/%E8%A8%AD%E5%AE%9A%E8%AA%AA%E6%98%8E)
